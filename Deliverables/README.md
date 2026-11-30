@@ -6,7 +6,7 @@ This directory contains a **technical report** and **presentation** detailing th
  
 | File | Type | Description |
 |------|------|-------------|
-| `report.pdf` | Technical Report | Full write-up of methodology, analysis, and results |
-| `presentation.pdf` | Slide Deck | Summary of process and key engineering outcomes |
+| `401_REPORT.pdf` | Technical Report | Full write-up of methodology, analysis, and results |
+| `presentation.pdf` | TBA |
  
 ---
